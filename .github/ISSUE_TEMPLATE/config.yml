@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or private message
+    url: https://lox.birch-ave.com/support.html
+    about: Ask us by email, in English or German. / Schreib uns per E-Mail, auf Deutsch oder Englisch.
+  - name: Security problem
+    url: https://github.com/andelz/lox-release/security/advisories/new
+    about: Please report it privately, never in a public issue.

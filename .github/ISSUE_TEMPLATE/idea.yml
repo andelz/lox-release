@@ -1,0 +1,20 @@
+name: Idea
+description: Something you would like LOX to do
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Please leave out anything personal, and documents or screenshots that show them.
+
+        Has someone suggested it already? Then add a 👍 to that issue, which helps us see what matters most. You can write in English or German.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like LOX to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help you with?

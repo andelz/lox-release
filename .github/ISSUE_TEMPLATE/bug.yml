@@ -1,0 +1,53 @@
+name: Problem
+description: Something in LOX is broken or behaves strangely
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Please don't add your passphrase, PIN or unlock code, vault files or backups, or documents and screenshots that show them. To tell us something in private, [write to us](https://lox.birch-ave.com/support.html) instead.
+
+        You can write in English or German.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen too?
+      placeholder: |
+        1. Open …
+        2. Click …
+  - type: input
+    id: version
+    attributes:
+      label: LOX version
+      description: You find it in LOX under Settings → About.
+      placeholder: 1.1.1
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Where did you get LOX?
+      options:
+        - Microsoft Store
+        - Direct download
+        - Google Play
+        - I don't know
+    validations:
+      required: true
